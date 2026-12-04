@@ -1,106 +1,156 @@
-# PUYU
+# 🇵🇪 PUYU
 
 ### Raíces ancestrales. Ciencia del futuro.
 
-**Versión:** 0.26.5-dev  
-**Origen:** Perú, 2026  
-**Fundador, creador y desarrollador principal:** Ing. Jhony Raphael Urquiaga Casahuaman.
+![Versión](https://img.shields.io/badge/Versión-0.26.6-00897B)
+![Windows](https://img.shields.io/badge/Windows-x64-0078D4)
+![Python](https://img.shields.io/badge/Python-Programación-3776AB)
+![R](https://img.shields.io/badge/R-Estadística-276DC3)
+![Perú](https://img.shields.io/badge/Desarrollado_en-Perú-red)
+![Distribución](https://img.shields.io/badge/Distribución-Gratuita-success)
 
 ## Acerca de PUYU
 
-PUYU es una plataforma científica peruana desarrollada para facilitar el aprendizaje, la investigación ambiental y el análisis de datos mediante herramientas accesibles, interactivas y reproducibles.
+PUYU es una plataforma peruana de investigación científica y aprendizaje ambiental, desarrollada para facilitar la adquisición, procesamiento, análisis y modelamiento de datos mediante herramientas interactivas y reproducibles.
 
-Nace con el propósito de acercar la ciencia de datos a estudiantes, docentes, ingenieros e investigadores, integrando la identidad cultural del Perú con las tecnologías contemporáneas.
+Nace con el propósito de acercar la ciencia de datos a estudiantes, docentes, ingenieros, profesionales e investigadores, integrando la identidad cultural del Perú con las tecnologías contemporáneas.
 
-## Funcionalidades
+## 📥 Descarga PUYU
 
-- Exploración de estaciones meteorológicas e hidrológicas.
-- Adquisición de información del portal oficial de SENAMHI.
-- Selección geográfica de estaciones mediante herramientas SIG.
-- Importación de datos propios.
-- Análisis exploratorio de datos (EDA).
-- Diagnóstico y transformación de datos.
-- Métodos de imputación y control de calidad.
-- Visualización científica.
-- Métodos estadísticos.
-- Modelamiento y aprendizaje automático.
-- Entorno de programación en Python y R.
-- Asistente de inteligencia artificial.
-- Escuela interactiva de aprendizaje automático: PUYU Aprende.
-- Bitácora, trazabilidad y exportación de resultados.
+| Producto | Versión | Descarga |
+|---|---|---|
+| Instalador completo para Windows x64 | 0.26.5 | [Descargar instalador](https://github.com/urquiaga7277/PUYU-Core/releases/tag/v0.26.5) |
+| Actualización del entorno Desarrollador | 0.26.6 | [Descargar actualización](https://github.com/urquiaga7277/PUYU-Core/releases/tag/v0.26.6) |
 
-## Instalación y ejecución
+[Consultar todas las versiones](https://github.com/urquiaga7277/PUYU-Core/releases)
 
-1. Descomprimir la carpeta de PUYU.
-2. Ejecutar INICIAR_PUYU.bat.
-3. Permitir la preparación de las dependencias necesarias.
-4. Acceder a la interfaz mediante el navegador.
+## 🌎 Funcionalidades
 
-PUYU utiliza un entorno local. Esta versión requiere Python y determinadas funcionalidades necesitan conexión a internet.
+| Módulo | Características |
+|---|---|
+| Explora | Exploración geográfica y selección de estaciones meteorológicas |
+| Adquisición | Descarga de información hidrometeorológica del SENAMHI |
+| Datos — EDA | Análisis exploratorio, diagnóstico y estadística descriptiva |
+| Transformación | Limpieza, imputación y procesamiento de datos |
+| Visualización | Gráficos científicos e interactivos |
+| Métodos científicos | Aplicación de procedimientos estadísticos y científicos |
+| Modelamiento | Modelos estadísticos y aprendizaje automático |
+| Desarrollador | Programación científica en R y Python |
+| Guía de código | Ejemplos e instrucciones integradas de programación |
+| Asistente IA | Herramientas de apoyo al investigador |
+| Bitácora | Registro y trazabilidad de operaciones |
+| Exportar | Exportación de datos y resultados |
 
-## Principios científicos
+## 💻 Instalación
 
-PUYU prioriza:
+1. Descargar el instalador de PUYU v0.26.5.
+2. Ejecutar el archivo de instalación.
+3. Completar el asistente.
+4. Abrir PUYU desde el acceso directo del escritorio.
 
-1. Integridad de los datos.
-2. Trazabilidad.
-3. Reproducibilidad.
-4. Transparencia científica.
-5. Aprendizaje.
-6. Eficiencia.
+No es necesario instalar Python, Git ni Node.js por separado para utilizar la distribución Windows.
 
-Los archivos originales deben conservarse. Las transformaciones generan conjuntos derivados y los resultados deben interpretarse considerando los supuestos y limitaciones de cada método.
+### Actualización a v0.26.6
 
-## Privacidad
+1. Descargar el parche de actualización.
+2. Descomprimir el archivo ZIP.
+3. Cerrar completamente PUYU.
+4. Ejecutar APLICAR.cmd.
+5. Abrir nuevamente PUYU.
 
-PUYU está diseñado para trabajar con procesamiento local.
+El actualizador verifica la compatibilidad de los archivos antes de modificarlos e incluye un mecanismo de restauración.
 
-Las consultas a SENAMHI, los recursos cartográficos, determinados motores científicos y los proveedores de inteligencia artificial requieren conexiones externas.
+## 📊 Programación científica
 
-## Autoría
+PUYU integra entornos de programación en R y Python para el análisis de datos.
 
-Copyright © 2026 Jhony Raphael Urquiaga Casahuaman.
+La actualización v0.26.6 incorpora el acceso a múltiples conjuntos de datos mediante alias personalizados.
 
-Concepción, dirección, desarrollo e integración de PUYU: Ing. Jhony Raphael Urquiaga Casahuaman, Perú.
+### Ejemplo en R
 
-## Reconocimientos
+```r
+names(puyu)
 
-Se reconoce especialmente a Dany Daniel Neyra, autor de Garúa, herramienta que contribuye a la adquisición de información hidrometeorológica.
+datos <- rbind(
+    puyu$enero,
+    puyu$febrero,
+    puyu$marzo
+)
 
-PUYU incorpora una adaptación de Garúa 0.32.0+puyu.1 orientada a preservar la integridad y trazabilidad de los datos adquiridos.
+summary(datos)
+```
 
-Se reconoce al Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI) como fuente de información meteorológica e hidrológica.
+### Ejemplo en Python
 
-Asimismo, se reconoce a los autores y colaboradores de Leaflet, Plotly, Papa Parse, Pyodide, webR y demás tecnologías empleadas.
+```python
+import pandas as pd
 
-Los componentes de terceros conservan sus respectivas licencias y derechos de autor.
+datos = pd.concat([
+    puyu["enero"],
+    puyu["febrero"],
+    puyu["marzo"]
+], ignore_index=True)
 
-## Citación científica
+print(datos.describe())
+```
 
-Si utilizas PUYU en una tesis, investigación o publicación científica, reconoce su contribución mediante la siguiente referencia:
+Los alias deben corresponder a los conjuntos cargados por el investigador.
 
-Urquiaga Casahuaman, J. R. (2026). PUYU: Plataforma peruana de investigación científica y aprendizaje ambiental (versión 0.26.5-dev) [Software].
+## 🔬 Investigación y reproducibilidad
 
-Consulta CITATION.cff para obtener los datos de citación.
+PUYU promueve la conservación de los datos originales, la trazabilidad de las transformaciones y la interpretación responsable de los resultados científicos.
 
-## Licenciamiento
+Los usuarios deben verificar los supuestos, unidades, referencias, limitaciones y pertinencia de los métodos empleados.
 
-Consulta el archivo LICENSE para conocer las condiciones vigentes.
+## 🖥️ Requisitos del sistema
 
-La política definitiva de distribución del desarrollo propio se encuentra en revisión.
+- Windows 10 u 11 de 64 bits, sujetos a compatibilidad.
+- Navegador Chrome o Microsoft Edge compatible.
+- Conexión a Internet para la adquisición de datos y determinados motores o servicios.
+- Espacio de almacenamiento suficiente para los conjuntos de datos y resultados.
 
-Las licencias originales de terceros permanecen vigentes.
+El instalador base fue probado satisfactoriamente en dos computadoras, incluyendo un equipo sin Python instalado.
 
-## Visión futura
+La compatibilidad del parche con todas las variantes de instalación continúa en evaluación.
 
-PUYU aspira a consolidarse como una plataforma científica colaborativa que promueva la participación de estudiantes, investigadores, docentes y desarrolladores en la creación y validación de herramientas científicas.
+## 📚 Citación científica
 
-## Estado del proyecto
+Si utilizas PUYU en una tesis, investigación, artículo o publicación científica, se recomienda reconocer su contribución.
 
-Versión de desarrollo con validaciones funcionales y científicas realizadas.
+Urquiaga Casahuaman, J. R. (2026). PUYU: Plataforma peruana de investigación científica y aprendizaje ambiental [Software].
 
-La instalación en equipos nuevos, la regresión integral y determinadas funcionalidades de adquisición requieren pruebas adicionales antes de declarar una versión estable.
+https://github.com/urquiaga7277/PUYU-Core
+
+Consultar también el archivo CITATION.cff.
+
+## 🤝 Reconocimientos
+
+- Dany Daniel Neyra, autor original de Garúa.
+- Servicio Nacional de Meteorología e Hidrología del Perú (SENAMHI).
+- Desarrolladores y colaboradores de las bibliotecas y tecnologías incorporadas.
+
+PUYU es un proyecto independiente y no representa oficialmente al SENAMHI.
+
+## ⚖️ Licencias
+
+Consultar el archivo LICENSE y los avisos de terceros en THIRD_PARTY_NOTICES.md.
+
+Los componentes de terceros conservan sus respectivas licencias. La licencia académica de PUYU permanece como borrador para revisión jurídica.
+
+La revisión del cumplimiento de las obligaciones de distribución, incluyendo AGPL y el código fuente correspondiente a los ejecutables, continúa pendiente.
+
+## 👨‍💻 Autor
+
+**Ing. Jhony Raphael Urquiaga Casahuaman**
+
+Fundador, creador y desarrollador principal de PUYU.
+
+Perú — 2026.
 
 ---
 
-**PUYU — Ciencia, cultura y tecnología desde el Perú.**
+### PUYU
+
+**Raíces ancestrales. Ciencia del futuro.**
+
+🇵🇪 Ciencia y tecnología desarrolladas en el Perú.
