@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si utilizas PUYU en una investigación, tesis o publicación científica, cita este software y reconoce las fuentes de datos correspondientes."
+title: "PUYU: Plataforma peruana de investigación científica y aprendizaje ambiental"
+type: software
+authors:
+  - given-names: "Jhony Raphael"
+    family-names: "Urquiaga Casahuaman"
+version: "0.26.5-dev"
+date-released: "2026-12-04"
+abstract: "Plataforma gratuita para el análisis de datos, investigación ambiental, estadística, programación científica y aprendizaje automático, desarrollada en Perú."
+keywords:
+  - Investigación científica
+  - Medio ambiente
+  - Meteorología
+  - Análisis de datos
+  - Estadística
+  - Aprendizaje automático
+  - Educación
+  - Perú

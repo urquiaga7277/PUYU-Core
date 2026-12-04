@@ -1,0 +1,32 @@
+#shell #work[data-module="Datos — EDA"] .eda-intro{margin:0 0 5px!important;padding:0!important;}
+#shell #work[data-module="Datos — EDA"] .eda-intro h3{font-size:17px!important;line-height:1.2!important;margin:0 0 2px!important;}
+#shell #work[data-module="Datos — EDA"] .eda-intro p{font-size:12px!important;line-height:1.35!important;margin:0!important;}
+#shell #work[data-module="Datos — EDA"] .eda-cards{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;margin:5px 0 6px!important;}
+#shell #work[data-module="Datos — EDA"] .eda-cards article{padding:6px 9px!important;min-height:0!important;height:auto!important;border-radius:8px!important;box-shadow:none!important;display:flex!important;align-items:baseline!important;gap:7px!important;flex-wrap:wrap!important;}
+#shell #work[data-module="Datos — EDA"] .eda-cards strong{font-size:19px!important;line-height:1.25!important;margin:0!important;}
+#shell #work[data-module="Datos — EDA"] .eda-cards span{font-size:12px!important;line-height:1.25!important;}
+#shell #work[data-module="Datos — EDA"] .eda-diagnosis{padding:6px 9px!important;margin:5px 0!important;min-height:0!important;border-radius:7px!important;}
+#shell #work[data-module="Datos — EDA"] .eda-diagnosis h4{font-size:12px!important;display:inline!important;margin:0 5px 0 0!important;}
+#shell #work[data-module="Datos — EDA"] .eda-diagnosis p{font-size:12px!important;line-height:1.35!important;margin:0!important;display:inline!important;}
+#shell #work[data-module="Datos — EDA"] .eda-content>details{padding:6px 8px!important;margin:5px 0!important;}
+#shell #work[data-module="Datos — EDA"] .eda-tabs{padding:0 0 3px!important;}
+#shell #work[data-module="Datos — EDA"] .eda-content{padding:4px 6px 8px!important;}
+@media(max-width:850px){#shell #work[data-module="Datos — EDA"] .eda-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;}}
+/* Murales de ancho completo, servidos por el conector local. */
+#shell #investiga .lab aside#menu{background:linear-gradient(180deg,#321744,#512475 70%,#723982)!important;display:flex!important;flex-direction:column!important;gap:1px!important;padding:7px 7px 0!important;overflow:auto!important;}
+#shell #investiga .lab aside#menu::before{content:none!important;display:none!important}
+#shell #investiga .lab aside#menu::after{content:""!important;display:block!important;position:static!important;flex:1 0 145px!important;min-height:145px!important;max-height:none!important;width:calc(100% + 14px)!important;margin:0 -7px!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;opacity:1!important;mask:none!important;-webkit-mask:none!important;filter:none!important;transform:none!important;animation:none!important;background: url(mural-investiga-integrado.webp) center bottom / 100% auto no-repeat!important;pointer-events:none!important;}
+#shell #investiga:has(.model-page) .lab aside#menu::after{background-image:url(mural-modela-integrado.webp)!important}
+#shell #investiga:has(.school-page) .lab aside#menu::after{background-image:url(mural-aprende-integrado.webp)!important;min-height:220px!important;flex-basis:220px!important}
+#shell #investiga .lab aside#menu>button{flex:0 0 auto!important;min-height:30px!important;padding:5px 7px!important;margin:0!important;line-height:1.2!important;font-size:13px!important;}
+#shell #investiga.ide-focus .lab aside#menu{display:none!important}
+#shell #explora .explorer aside:last-child .selection-art{background: url(mural-investiga-integrado.webp) center bottom / 100% auto no-repeat!important;opacity:1!important;mask:none!important;filter:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;min-height:150px!important;flex:1 0 150px!important;margin:8px -12px -12px!important;width:calc(100% + 24px)!important;}
+#shell #work[data-module="Datos — EDA"] .eda-cards article{min-height:0!important;height:auto!important;padding:5px 9px!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important;}
+#shell #work[data-module="Datos — EDA"] .eda-intro h3{font-size:16px!important}
+#shell #work[data-module="Datos — EDA"] .eda-content .eda-diagnosis{padding:5px 8px!important;margin:4px 0!important}
+/* Transición continua incluso cuando queda poco espacio vertical. */
+#shell #investiga .lab aside#menu::after{mask-image:linear-gradient(to bottom,transparent 0,black 32px)!important;-webkit-mask-image:linear-gradient(to bottom,transparent 0,black 32px)!important;}
+#shell #explora .explorer>aside:last-child{overflow:hidden!important;}
+#shell #explora .explorer>aside:last-child #basket{min-height:0;overflow:auto;}
+#shell #explora .explorer>aside:last-child .selection-art{display:block!important;flex:1 0 145px!important;height:auto!important;min-height:145px!important;max-height:220px!important;margin:auto -12px -12px!important;background-size:100% auto!important;mask-image:linear-gradient(to bottom,transparent 0,black 35%)!important;-webkit-mask-image:linear-gradient(to bottom,transparent 0,black 35%)!important;}
+#shell #explora .explorer>aside:last-child .selection-art{background-size:100% 100%!important;mask-image:linear-gradient(to bottom,transparent 0,transparent 13%,black 56%)!important;-webkit-mask-image:linear-gradient(to bottom,transparent 0,transparent 13%,black 56%)!important;}

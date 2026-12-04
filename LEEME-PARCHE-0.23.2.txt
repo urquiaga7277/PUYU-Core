@@ -1,0 +1,2 @@
+PUYU v0.23.2-dev
+Cerrar el servidor, extraer sobre v0.23.1 y reiniciar. Repetir la consulta. Los CSV rechazados se pueden descargar o revisar en importación; no se regularizan automáticamente.

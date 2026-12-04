@@ -1,0 +1,7 @@
+PUYU v0.24.9-dev
+SIG: ZIP/SHP y PRJ, detección CRS WGS84 compatible; RAR no soportado. Prueba sintética ZIP realizada; archivos del usuario no probados.
+IA: comprobación explícita mediante consulta mínima autorizada, estado y diagnósticos HTTP; no probada con credenciales reales. No ejecuta automáticamente código generado.
+Aprende: vista integrada, ejercicios interactivos con datos ficticios, nueve lecciones y plantillas de código; red densa ilustrativa. Los scripts de ejemplo no se han ejecutado en webR/Pyodide.
+Random Forest: regresión con un predictor, 40 árboles bootstrap, profundidad 6, mínimo 3 por hoja. Las plantillas R/Python utilizan implementaciones distintas; no garantizan predicciones idénticas.
+Validación: 6 controles comparación, 8 visualización, 24 núcleo, 6 conector, 4 SIG sintético, prueba Random Forest. Sintaxis comprobada. Pruebas integrales Edge y API real pendientes.
+Motor de adquisición sin cambios.

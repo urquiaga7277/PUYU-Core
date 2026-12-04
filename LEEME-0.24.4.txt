@@ -1,0 +1,4 @@
+PUYU v0.24.4 — aplicar sobre v0.24.3, cerrar servidor y reiniciar.
+Códigos: indicar -888 y confirmar su significado; revisar faltantes y previsualizar imputación o normalizar a vacío. Original intacto.
+SIG: polígonos WGS84, GeoJSON/KML/KMZ/SHP/ZIP, buffer aproximado local 0–100 km; no reproyecta, no interpreta PRJ, ni muestra polígono de buffer. Selección por área intersectada con filtros actuales. SHP complejos: preferir GeoJSON.
+Modelos: tres existentes; plantillas R/Python, no ejecución automática, requieren paquetes compatibles y verificación de datos. Asistente local por reglas, no IA generativa. Resultados: derivados y gráficos guardados. Prueba Edge y motores R/Python pendiente.

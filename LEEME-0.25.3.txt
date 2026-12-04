@@ -1,0 +1,15 @@
+PUYU v0.25.3-dev — consolidación
+
+Inicio: INICIAR_PUYU.bat. Se mantiene la comprobación del motor existente y la preparación automática únicamente cuando faltan dependencias.
+
+Cambios:
+- Tipografía Trebuchet MS / Segoe UI Variable / Segoe UI según disponibilidad del sistema; sin descarga de fuentes.
+- Portada con relación de aspecto 1672:941, fondo adaptativo, aves SVG animadas, reflejos, ondas y control de pausa. No hay animación corporal independiente de los personajes originales.
+- Explora: menú de investigación y resumen inferior ocultos; mapa ocupa el espacio liberado. Ilustración con bordes difuminados.
+- CSV: equivalencias entre códigos del catálogo (cod, cod_ui, cod_old) comprobadas en Python y JS. Se acepta un alias únicamente si pertenece a una sola estación del catálogo y coincide el nombre; se conserva el código original y se rechaza otro periodo o una identidad no comprobada. La descarga y el almacenamiento REPORTES se conservan.
+- Modelamiento: selector del conjunto y variables disponibles; los campos temporales están identificados. Las tablas derivadas solo contienen sus propias variables. Los cuatro modelos siguen siendo de un predictor.
+- Aprende: tarjetas, progreso, casos ambientales con datos sintéticos, gráficas de entrenamiento y prueba, comparación del bosque con una regresión, y red densa entrenada localmente con pesos, probabilidades y curvas de error. No es CNN. Las plantillas R/Python se mantienen; su ejecución web no fue validada en esta entrega.
+- Gemini: API REST nativa (models y generateContent, autenticación x-goog-api-key); catálogo filtrado por generateContent; la primera página puede no contener todos los modelos. La verificación sigue siendo explícita. Sin credenciales reales no se certifica conexión a proveedores. No hay ejecución automática general de prompts.
+- Exportación: separación de botones, conservando comandos existentes.
+
+Pruebas: 519 equivalencias del catálogo en ambos lectores, 4 pruebas nuevas de regresión, 18 pruebas del motor híbrido, 6 conector, HTTP local con adquisición controlada, 24 núcleo, 8 visualización, 6 comparación, EDA matemática y 6 ayuda contextual. Red densa: pérdida de entrenamiento inicial 0.7971, final 0.1713; exactitud de prueba 85% en el escenario sintético predeterminado. No se realizó prueba integral de Edge/Windows ni descarga en vivo SENAMHI ni conexión API con clave real. Mantener copia anterior.

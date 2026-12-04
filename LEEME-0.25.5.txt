@@ -1,0 +1,4 @@
+PUYU v0.25.5-dev — compilación de desarrollo para pruebas
+Extraer todo el ZIP y ejecutar INICIAR_PUYU.bat.
+Incluye cambios de interfaz en Visualización, Modelamiento, Aprende y Asistente IA, e integración de Ollama junto a los seis proveedores remotos.
+Comprobaciones de esta entrega: sintaxis JavaScript y Python; 24 controles core, 8 de visualización y 6 pruebas del conector superados. No se ha completado la validación visual definitiva ni las conexiones reales con credenciales de los siete proveedores. No se garantiza coincidencia exacta con los prototipos. Conservar la versión anterior como respaldo. No compartir claves API.

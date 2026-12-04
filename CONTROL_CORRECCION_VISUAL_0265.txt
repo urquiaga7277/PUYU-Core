@@ -1,0 +1,7 @@
+PUYU v0.26.5-dev — Corrección visual sobre el ZIP entregado por el usuario
+
+Causa confirmada: STATIC en conector.py no incluía las imágenes de mural ni puyu-ui264.css. El servidor rechazaba esos recursos con HTTP 404. Se incorporaron únicamente los recursos necesarios a la lista permitida, sin abrir acceso al resto del directorio.
+
+Cambios: index.html (versión y hoja CSS), conector.py (lista de archivos estáticos), puyu-ui265.css (murales y EDA compacto). No se modificaron motores, datos, algoritmos ni licencias.
+
+Pruebas: con el Handler real y un estado de adquisición simulado, HTTP 200 y bytes coincidentes para index, CSS y tres murales; HTTP 404 para conector.py. Seis pruebas de tests/connector-test.py aprobadas. Chromium ejecutó los scripts reales con CSS e imágenes embebidos para evitar la restricción de navegación del entorno; EDA, Modelamiento, Aprende y Explora se abrieron a 1366×614 con datos sintéticos y sin errores JS registrados. Indicadores EDA de 35.75 px. Navegación HTTP desde Chromium bloqueada por ERR_BLOCKED_BY_ADMINISTRATOR; no se certifica el BAT en Windows ni la adquisición real SENAMHI.

@@ -1,0 +1,3 @@
+# PUYU v0.13.0-dev — revisión de interfaz EDA
+Tres secciones: Resumen, Datos, Exploración. Se conserva el motor estadístico previo. Filtros, interpretación, ajustes de distribución y acciones de gráficos en desplegables. Datos no muestra perfiles estadísticos. La completitud mide ausencia reconocida, no validez. Los códigos de ausencia requieren confirmación.
+Validación ejecutada: sintaxis eda.js, pruebas Node de matemática EDA y Core. Pendiente: prueba visual e integral en navegador Windows y adaptación de las pruebas de interfaz anteriores (esperan 12 pestañas). No se certifica equivalencia visual completa con la maqueta ni incorporación de métodos nuevos.

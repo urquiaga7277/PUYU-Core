@@ -1,0 +1,6 @@
+PUYU v0.24.8-dev — laboratorio IA y escuela inicial
+Base v0.24.6 + parche v0.24.7. Motor de adquisición sin cambios.
+Instalar en carpeta independiente. INICIAR_PUYU.bat; si faltan dependencias, PREPARAR_MOTOR.bat.
+IA: seis adaptadores HTTP, sesión conversacional en memoria, paneles, resumen local completo por variable, histograma de variable común, exportación ZIP. Clave en memoria; autorización por consulta. Los resúmenes incluyen códigos numéricos sin tratar. Contexto textual máximo 180000 bytes, no se trunca automáticamente. No ejecutar código de la IA automáticamente. Cambiar proveedor no elimina historial: use Nueva conversación si no desea compartirlo.
+PUYU Aprende: siete lecciones introductorias y ejercicio interactivo de regresión. No incorpora nuevos modelos ni redes neuronales entrenables.
+Pruebas locales: sintaxis, 6 adaptadores simulados, 5 controles EDA, 6 comparación/modelo, 8 visualización, 24 núcleo y 6 conector. No verificada ejecución en Edge ni APIs reales. Automatización de herramientas por prompts, Ollama y otros proveedores pendientes.

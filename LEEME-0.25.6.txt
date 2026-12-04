@@ -1,0 +1,4 @@
+PUYU 0.25.6-dev — actualización parcial comprobable
+Inicio: INICIAR_PUYU.bat.
+Cambios: espera y diagnóstico del filtro SENAMHI, progreso Aprende reiniciado con opción de reinicio, selector de tres modelos recomendados y catálogo avanzado, EDA y figuras desde solicitudes reconocidas en español mediante VisualLab, resultados tabulares y gráficos múltiples.
+No se ejecuta código arbitrario de IA. El reconocimiento de solicitudes es limitado y usa reglas locales, no un orquestador general de R/Python. No se ha probado Oxapata en vivo ni las siete API con credenciales.

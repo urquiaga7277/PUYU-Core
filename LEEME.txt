@@ -1,0 +1,1 @@
+PUYU 0.26.4: aplicar sobre v0.26.3. Cerrar PUYU, copiar index.html y puyu-ui264.css a la carpeta que contiene INICIAR_PUYU.bat, aceptar reemplazo de index.html, iniciar y pulsar Ctrl+F5. No sustituye motores ni datos.

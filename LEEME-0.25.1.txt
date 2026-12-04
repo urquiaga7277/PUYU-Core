@@ -1,0 +1,6 @@
+PUYU v0.25.1-dev
+- PUYU Aprende: retos con respuesta, 10 estrellas por reto correcto, progreso local persistente, animaciones CSS con respeto a movimiento reducido.
+- IA: consulta opcional del catálogo real del proveedor, selección de modelo y prueba de respuesta separada. La clave se mantiene solo en memoria; cambiar proveedor elimina la clave. El catálogo puede ser parcial o contener modelos no conversacionales. No se envían datos científicos al listar modelos.
+- Ajustes de contraste y distribución del área IA; configuración plegable.
+- CSV oficial con identidad discrepante: vista previa y confirmación explícita tras comprobar la fuente, sin sustituir el código interno por el solicitado.
+- Pruebas locales: sintaxis JS y Python; 24 controles core, 8 visualización y 6 conector. Sin prueba real de proveedores con claves ni de interfaz Edge en Windows.

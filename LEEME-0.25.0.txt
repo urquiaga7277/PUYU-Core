@@ -1,0 +1,8 @@
+PUYU v0.25.0-dev
+
+Cambios principales:
+- Mejor contraste visual en el diálogo de confirmación de adquisición.
+- Importación oficial SENAMHI más tolerante: si el código o periodo esperado no coincide con la metadata interna del CSV, se muestra aviso y se prioriza la metadata del archivo en lugar de bloquear la vista previa.
+- PUYU Aprende rediseñado con enfoque tipo laboratorio guiado: recompensas, tarjetas explicativas, panel lateral y ejemplos exportables a Desarrollador.
+- Ejemplos de aprendizaje enviados a Desarrollador ahora incluyen gráficos base para R y Python.
+- Asistente IA mejorado: modelos sugeridos por proveedor, mejor mensaje de estado, guía de problemas frecuentes y flujo de conexión más claro.

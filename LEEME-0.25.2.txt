@@ -1,0 +1,5 @@
+PUYU v0.25.2-dev
+Inicio unico: INICIAR_PUYU.bat. Se comprueba primero el motor existente, incluido un entorno reutilizable por version de Python en LOCALAPPDATA\PUYU. Solo se instalan dependencias cuando no se encuentra un motor funcional. No se ejecuta pip upgrade.
+Portada: ilustracion aprobada con enlaces reales, efectos de luz y agua, pausa de animaciones. Los personajes y aves de la ilustracion siguen siendo estaticos; se usan efectos superpuestos, no animacion esqueletica.
+Explora: franja cultural, navegacion a modulos, ilustraciones laterales, indicadores reales de seleccion y conjuntos. Investiga: paleta, tarjetas y menu renovados. Se conserva la adquisicion y almacenamiento existente.
+Pendiente: comprobacion visual en Edge, inicio en Windows y pruebas de proveedores reales. La escuela y el conector IA conservan las funciones de la base; no se han completado los nuevos laboratorios CNN ni solucionado el catalogo API en esta entrega.

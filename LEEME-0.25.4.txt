@@ -1,0 +1,4 @@
+PUYU 0.25.4-dev — revisión visual parcial
+Inicio: INICIAR_PUYU.bat. Se conserva el motor de adquisición y el iniciador anterior.
+Cambios: recorrido solar SVG con oscurecimiento de cielo, arte de mascota recortado de la referencia, iconos de navegación, vista previa de datos y relación descriptiva de variables en Modelamiento, ruta educativa de color, tabla de ejemplo y CSV de prácticas, celebración de nuevos retos, prioridad de modelos conversacionales y ayuda para cuota 429.
+Limitaciones: no es reproducción exacta de los cinco prototipos. El sol estático de la ilustración sigue visible; no hay animación corporal de personajes. Los datos educativos son sintéticos. La cuenta Gemini y Edge Windows no se han probado. El error 429 no se elimina desde PUYU si el proveedor no otorga cuota. El laboratorio de IA y los modelos avanzados conservan sus límites anteriores. No se han modificado el motor Garúa ni el importador.

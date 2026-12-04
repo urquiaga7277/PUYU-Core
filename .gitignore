@@ -1,0 +1,33 @@
+# Entornos de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Credenciales y configuraciones privadas
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.json
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Dependencias y compilaciones
+node_modules/
+build/
+dist/
+*.spec
+
+# Herramientas de desarrollo
+.vscode/
+.idea/
+.pytest_cache/

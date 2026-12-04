@@ -1,0 +1,6 @@
+PUYU v0.24.7-dev — parche sobre v0.24.6
+Cierre visible de diálogos; acceso a selección múltiple de estaciones y versiones; explicación de predictores y objetivos, sin selección automática de campos temporales; primera conexión opcional OpenAI Responses API con clave del usuario.
+La clave no se escribe en archivos ni en bitácora; permanece en el formulario mientras esté abierto. El usuario debe autorizar cada solicitud. El envío incluye todos los registros de los conjuntos marcados, sujeto a 180000 bytes de texto y 256000 bytes por solicitud. No se trunca silenciosamente. El proveedor puede aplicar límites de contexto y costes. No hay ejecución automática de código, conversación multivuelta ni herramientas autónomas; otros proveedores pendientes.
+El motor de adquisición y sus dependencias no se modifican. Los originales se conservan en REPORTES/adquisiciones, al lado de la carpeta de PUYU, en subcarpetas de cola y trabajo. No se eliminan automáticamente. Mantenga copias de seguridad y no borre la carpeta durante una sesión.
+Pruebas: sintaxis JS/Python; 8 controles visuales; 24 controles core; 6 conector; 6 comparación/modelo; 4 IA con transporte simulado. Pendiente prueba integral Windows/Edge y consulta con API real.
+Instalación: cerrar servidor, extraer sobre v0.24.6, aceptar reemplazos, iniciar y Ctrl+F5.

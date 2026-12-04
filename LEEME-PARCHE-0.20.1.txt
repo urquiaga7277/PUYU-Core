@@ -1,0 +1,4 @@
+PUYU v0.20.1-dev — corrección de adquisición
+Cerrar PUYU y el servidor. Extraer este ZIP sobre la carpeta PUYU-v0.20.0-dev, aceptar reemplazos, iniciar INICIAR_PUYU.bat y actualizar con Ctrl+F5.
+El CSV original se conserva íntegro. Si contiene filas de meses adyacentes, se incorporará completo con aviso explícito. La cobertura mensual excluye esas filas; el análisis del conjunto completo sí las incluye hasta que el investigador seleccione su periodo. Los archivos sin ninguna fila del mes solicitado o estructuralmente inválidos siguen siendo rechazados. No se cambia EDA ni los motores R/Python.
+Pruebas locales: conector (6 casos), sintaxis JavaScript y compilación Python. No se ha ejecutado Garúa en vivo con San Gaban ni comprobado la interfaz en Edge.

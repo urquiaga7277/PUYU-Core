@@ -1,0 +1,10 @@
+PUYU v0.26.1-final
+
+Ajustes aplicados:
+1. Portada: se ocultó la barra superior superpuesta y el botón flotante de pausa.
+2. Explora: se retiró el texto de “Catálogo Garúa…” y se reemplazó por referencia directa a SENAMHI.
+3. Nombres de conjuntos: ahora priorizan “Estación · mes año · código” cuando existe metadata SENAMHI.
+4. Investiga: el arte lateral se redujo y se integró mejor con el panel.
+5. Modelamiento / Aprende: se compactó la parte superior para aprovechar mejor la pantalla.
+6. Retroceso: desde PUYU Aprende, la flecha vuelve a Modelamiento antes de salir a otras vistas.
+7. Adquisición: textos visibles orientados a consulta oficial de SENAMHI.

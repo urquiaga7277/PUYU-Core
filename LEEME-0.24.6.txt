@@ -1,0 +1,13 @@
+PUYU v0.24.6-dev — Motor de adquisición híbrido (candidato a validación)
+
+1. NO sobrescribas tu instalación anterior. Extrae el ZIP completo en una carpeta nueva.
+2. Cierra el servidor anterior y sus pestañas de PUYU.
+3. Ejecuta INICIAR_PUYU.bat (igual que antes).
+4. Si el mensaje indica que faltan dependencias, ejecuta PREPARAR_MOTOR.bat una vez, y vuelve a iniciar PUYU. Esto usa un entorno local y no reemplaza Garúa global. Puede requerir internet para paquetes Python.
+5. Selecciona Carabayllo (111286), enero 2026, y confirma adquisición desde la interfaz de siempre.
+6. En el resumen debe indicar la procedencia: CSV oficial SENAMHI o Tabla SENAMHI — Garúa. Comprueba la tabla de EDA con el CSV oficial de referencia en tests/fixtures/111286_202601.csv.
+7. Cuando se obtenga la exportación oficial, se esperan los campos de origen completos, incluyendo índice UV; el archivo de referencia contiene 737 registros y precipitación S/D. Si la fuente cambia después, pueden variar los valores y el número de registros. No se completan fechas ausentes.
+
+El motor es una copia de Garúa 0.32.0+puyu.1 en third_party/garua_engine/src. El archivo original se conserva en REPORTES/adquisiciones (carpeta hermana de la carpeta de PUYU). Cuando se usa extracción de tabla, se conserva también la evidencia HTML y su huella. No se inventan columnas ni se descartan valores por rango físico. Si se solicita una verificación o falla la descarga oficial, no se intenta sortear el control.
+
+VALIDACIÓN: las pruebas de código, fixture real, cola HTTP con subproceso simulado y selector DOM fueron superadas. La conexión real a SENAMHI, la descarga del navegador a disco y la navegación integral en Edge/Windows todavía NO se han validado en este entorno. Esta entrega no debe considerarse publicación estable hasta aprobar esas pruebas. Consulta docs/CONTROL_CALIDAD_ADQUISICION_V0246.md.
